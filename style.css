@@ -1,0 +1,11 @@
+p{
+color:red;  
+font-size:large;
+font-family: 'Times New Roman', Times, serif;
+}
+body{
+    background-color: bisque;
+    background-image: url(streszczenie-akwarela-wzor-z-abstrakcyjnych-ksztaltow_52683-56397.avif);
+    max-width: 800px;
+    margin:auto;
+}
